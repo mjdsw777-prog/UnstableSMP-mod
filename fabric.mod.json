@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "unstable_smp",
+  "version": "${version}",
+  "name": "Unstable SMP World Control",
+  "description": "Unstable SMP archive, F9 control center, orbital tokens, location shortcuts and VexBot random encounters.",
+  "authors": ["Teowok0k"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.teowok0k.unstablesmp.UnstableSMPMod"],
+    "client": ["dev.teowok0k.unstablesmp.UnstableSMPClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
